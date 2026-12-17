@@ -13,7 +13,6 @@ Fatigue life of MMCs depends on many interacting factors (stress, notch severity
 - 20 materials, 4 aluminium matrix families (2xxx, 6xxx, 7xxx, Al-Si), 6 reinforcement types (SiC, TiB2, ZrO2, BN, etc.)
 - Target: log10(cycles to failure)
 - Features: stress amplitude, stress concentration factor (Kt), stress ratio (R), temperature, reinforcement volume %, additive-manufactured flag, matrix family, reinforcement class
-- Sources: [list the papers or DOIs here]
 
 ## Method
 1. Filtered high-quality rows and encoded categorical features
