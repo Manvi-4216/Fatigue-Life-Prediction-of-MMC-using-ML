@@ -33,8 +33,6 @@ Fatigue life of MMCs depends on many interacting factors (stress, notch severity
 
 MAE and RMSE are in log10(cycles). Stress amplitude (~60%) and Kt (~17%) were the most important features in the Random Forest.
 
-![Predicted vs actual](images/predicted_vs_actual.png)
-
 ## Limitations
 - Small dataset (163 points) from multiple sources, so results may not generalise to new material systems
 - Single train-test split, no cross-validation yet [update when added]
